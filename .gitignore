@@ -1,0 +1,15 @@
+# Visual Studio build output and per-user settings
+x64/
+Debug/
+Release/
+.vs/
+*.vcxproj.user
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.log
+*.exe
